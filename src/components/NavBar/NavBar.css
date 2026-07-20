@@ -1,0 +1,95 @@
+nav {
+    position: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 16px 32px;
+}
+
+.logo {
+    transition: 0.5s ease-in-out;
+}
+
+nav .logo {
+    width: 60px;   
+}
+
+.logo:hover {
+    transform: scale(1.1);
+    animation: vibrato 0.4s ease-in-out;
+}
+
+@keyframes vibrato {
+    0%   { transform: scale(1.1) rotate(0deg); }
+    25%  { transform: scale(1.1) rotate(-8deg); }
+    50%  { transform: scale(1.1) rotate(6deg); }
+    75%  { transform: scale(1.1) rotate(-3deg); }
+    100% { transform: scale(1.1) rotate(0deg); }
+}
+
+nav .links {
+    display: flex;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 32px;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    transition: ease-in-out 0.15s;
+}
+
+nav a:hover {
+    color: var(--purple);
+    font-weight: 600;
+}
+
+.menu-hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    background: transparent;
+    border: 0;
+
+}
+
+.menu-hamburger img {
+    width: 30px;
+    height: 30px;
+}
+
+@media (max-width: 768px) {
+    .menu-hamburger{
+        display: flex;
+    }
+    nav .links {
+        opacity: 0;
+        background-color: var(--background);
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        pointer-events: none;
+        z-index: 11;
+    }
+
+    nav .links.open {
+        opacity: 1;
+        pointer-events: auto;
+    }
+
+    nav a {
+        margin: 24px 0;
+        font-size: 24px; 
+    }
+}

@@ -1,0 +1,89 @@
+.clients {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 64px;
+    position: relative;
+    overflow: hidden;
+    height: 800px;
+}
+
+.clientsCaroussel .swiper {
+    padding:20px;
+    margin-bottom: 40px;
+
+}
+
+.swiper-slide {
+    height: auto; 
+}
+
+
+.clients h2 {
+    margin: 64px 0 16px 0;
+}
+
+.clients h3 {
+    margin-top: 16px;
+    text-align: left;
+}
+
+.clientCard p {
+    font-weight: 300;
+    margin: 0;
+    text-align: left;
+}
+
+.clientCard {   
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 540px;
+    background-color: var(--background);
+    border: var(--light_purple) 3px solid;
+    border-radius: 25px;
+    padding: 16px;
+}
+
+.clientImg {
+    border-radius: 100%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.clientCard .stars img{
+    width: 46px;
+}
+
+.clientCard .stars{
+    flex-shrink: 0;
+    margin-top: auto;
+    width: 100%;
+    justify-content: center;
+    display: flex;
+}
+
+
+@media (max-width: 768px) {
+    .clientCard {
+        height: 420px;
+    }
+
+    .clientImg {
+        width: 120px;
+        height: 120px;
+    }
+
+    .clientCard p {
+        font-size: 14px;
+    }
+
+    .clientsCaroussel .swiper {
+        margin-bottom: 16px;
+    }
+
+    .clientCard .stars img{
+        width: 32px;    
+    }
+
+}

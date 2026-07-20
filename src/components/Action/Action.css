@@ -1,0 +1,45 @@
+.action {
+    text-align: center;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 128px;
+}
+
+.action .logo {
+    width: 146px;
+}
+
+.action p{
+    margin: 0 0 32px 0;
+}
+
+
+.action h2{
+    margin: 0 0 16px 0;
+}
+
+.action button {
+
+    margin-top: 64px;
+    background-color: var(--purple);
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    width: 350px;
+    height: 80px;
+    color: #fff;
+    font-size: 24px;
+    border-radius: 25px;
+    border: 0;
+    transition: ease-in-out 0.2s;
+}
+
+
+.action button:hover {
+    font-weight: 800;
+    transform: scale(1.1);
+    background-color: #f401d4;
+}
+

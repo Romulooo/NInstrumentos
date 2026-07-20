@@ -1,0 +1,29 @@
+.qualities {
+    display: flex;
+    background-color: #EFEFEF;
+    height: auto;
+    flex-direction: column;
+    margin-bottom: 16px;
+    padding-bottom: 32px;
+}
+
+.qualities-cards {
+    margin: 16px 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+    .qualities {
+        align-items: center;
+        height: auto;
+    }
+
+    .qualities-cards {
+        flex-direction: column;
+        margin: 0;
+    }
+
+}
+

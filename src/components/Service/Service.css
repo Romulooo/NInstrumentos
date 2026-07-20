@@ -1,0 +1,39 @@
+.service {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    padding: 80px 260px 300px 260px;
+    text-align: center;
+}
+
+.service .logo {
+    display:inline-block;
+    height: 100px;
+}
+
+.service p {
+    color: #fff;
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 24px;
+    margin-left: 0;
+    margin-bottom: 32px;
+}
+
+.text-emphasis {
+    color: var(--purple);
+    font-weight: 500;
+}
+
+@media (max-width: 768px) {
+    .service {
+        padding: 0 60px 80px 60px;
+    }
+
+    .service p{
+        font-size: 16px;
+        margin: 0;
+    }
+}

@@ -1,0 +1,103 @@
+.about {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 64px;
+    position: relative;
+    overflow: hidden;
+    height: 800px;
+}
+
+.about h2 {
+    margin: 64px 0 0 0;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.about-info {
+    margin-left: 64px;
+    width: 40%;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 86px;
+}
+
+.about-info .logo {
+    margin: 0;
+    width: 100px;
+}
+
+.about-info p {
+    margin: 0;
+}
+
+.vinil-img {
+    margin-top: 64px;
+    margin-right: 232px;
+    width: 500px;
+}
+
+.amp-img{
+    scroll-behavior: none;
+    width: 232px;
+    position: absolute;
+    right: 132px;
+    margin-top: 280px;
+    z-index: -1;
+}
+
+.guitar-img {
+    scroll-behavior: none;
+    position: absolute;
+    width: 316px;
+    right: 396px;
+    margin-top: 428px;
+}
+
+@media (max-width: 768px) {
+    .about {
+        height: auto;
+        padding-bottom: 16px; 
+    }
+
+    .about-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-info {
+        width: 90%;
+        margin-left: 0;
+        margin-top: 32px;
+    }
+
+    .about-imgs {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        margin-top: 48px;
+        gap: 32px;
+    }
+
+    .vinil-img {  
+        width: 180px;
+        margin: 0;
+    }
+
+    .amp-img {
+        position: static;
+        width: 150px; 
+        margin: 0;
+    }
+
+    .guitar-img {
+        position: static;
+        width: 200px;
+        margin: 0;
+    }
+}

@@ -1,0 +1,47 @@
+.quality-card {
+    width: 416px;
+    border: solid #fff;
+    padding: 32px;
+    border-radius: 25px;
+    height: 290px;
+}
+
+.quality-card h3 {
+    font-weight: 500;
+}
+
+.quality-card p {
+    margin: 8px 0 0 0;
+}
+
+.quality-title {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.quality-title img {
+    width: 44px;
+    margin-right: 8px;
+}
+
+
+
+@media (max-width: 768px) {
+    .quality-card {
+        width: 348px;
+        padding: 16px;
+        height: 232px;
+        margin-bottom: 16px;
+    }
+
+    .quality-title img {
+        width: 36px;
+        margin-right: 6px;
+    }
+
+    .qualities h2 {
+        margin-bottom: 16px;
+    }
+
+}
