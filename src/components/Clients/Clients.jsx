@@ -14,6 +14,9 @@ import bilieJoeImg from '../../assets/Clients/BillieJoe.jpg';
 import pittyImg from '../../assets/Clients/Pitty.avif';
 import slashImg from '../../assets/Clients/Slash.jpg';
 import tonyIommiImg from '../../assets/Clients/TonyIommi.webp';
+import jimiImg from '../../assets/Clients/JimiHendrix.jpg';
+import betoImg from '../../assets/Clients/BetoHinoto.jpg';
+
 
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
@@ -23,7 +26,7 @@ const data = [
   {
     name: "Billie Joe Armstrong",
     img: bilieJoeImg,
-    review: '“A primeira vez que peguei minha guitarra da Nilson, soube que a busca pelo timbre tinha acabado. O setup de luthier fez toda a diferença na estrada. Já fiz mais de 40 shows com ela e a afinação continua impecável, mesmo sob luzes quentes e viagens constantes.”',
+    review: '“A primeira vez que peguei minha guitarra da NInstrumentos, soube que a busca pelo timbre tinha acabado. O setup de luthier fez toda a diferença na estrada. Já fiz mais de 40 shows com ela e a afinação continua impecável, mesmo sob luzes quentes e viagens constantes.”',
   },
   {
     name: "Pitty",
@@ -41,14 +44,14 @@ const data = [
     review: '“O nível de detalhe no acabamento, o verniz e a escolha exótica das madeiras são de outro mundo. É uma verdadeira obra de arte que chama atenção quando está no suporte, mas que ruge como um monstro quando eu ligo no amplificador valvulado.”',
   },
   {
-    name: "Billie Joe Armstrong",
-    img: bilieJoeImg,
-    review: '“A primeira vez que peguei minha guitarra da Nilson, soube que a busca pelo timbre tinha acabado. O setup de luthier fez toda a diferença na estrada. Já fiz mais de 40 shows com ela e a afinação continua impecável, mesmo sob luzes quentes e viagens constantes.”',
+    name: "Jimi Hendrix",
+    img: jimiImg,
+    review: '“Comprei minha guitarra com uma certa expectativa, mas ela superou tudo logo no primeiro ensaio. A tocabilidade é surreal de confortável e a pegada do braço parece que foi feita sob medida pra minha mão.”',
   },
   {
-    name: "Billie Joe Armstrong",
-    img: bilieJoeImg,
-    review: '“A primeira vez que peguei minha guitarra da Nilson, soube que a busca pelo timbre tinha acabado. O setup de luthier fez toda a diferença na estrada. Já fiz mais de 40 shows com ela e a afinação continua impecável, mesmo sob luzes quentes e viagens constantes.”',
+    name: "Beto Hinoto",
+    img: betoImg,
+    review: '“O nível de detalhe no acabamento dessa N chama a atenção de longe, mas o que realmente impressiona é a resposta sonora. O sustain é incrível e os captadores entregam uma definição de nota que nunca consegui tirar de outro instrumento. Virou minha guitarra principal instantaneamente.”',
   }
 ]
 

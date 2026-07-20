@@ -8,13 +8,14 @@
 }
 
 .qualities-cards {
+    gap: 16px;
     margin: 16px 80px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 800px) {
     .qualities {
         align-items: center;
         height: auto;

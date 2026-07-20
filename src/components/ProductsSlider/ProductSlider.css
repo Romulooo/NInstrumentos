@@ -10,7 +10,8 @@
 }
 
 .productCard {
-    width: 300px;
+    width: 100%;
+    max-width: 300px;
     height: 442px;
     background-color: #EFEFEF;
     border: #C9C9C9 3px solid;

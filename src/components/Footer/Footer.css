@@ -64,8 +64,14 @@ footer h4 {
 @media (max-width: 768px) {
     footer {
         flex-direction: column;
-        gap: 64px;
-        padding: 48px 96px;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+        gap: 36px;
+    }
+
+    .network {
+        justify-content: center;
     }
 
 }

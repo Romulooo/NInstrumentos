@@ -1,8 +1,8 @@
 import './Footer.css';
 import logoImg from '../../assets/Icons/Logo.svg';
-import facebookIcon from "../../assets/Icons/Facebook.svg"
-import linkedinkIcon from "../../assets/Icons/LinkedIn.svg"
-import instaIcon from "../../assets/Icons/Insta.svg"
+import facebookIcon from "../../assets/Icons/Facebook.svg";
+import linkedinkIcon from "../../assets/Icons/LinkedIn.svg";
+import instaIcon from "../../assets/Icons/Insta.svg";
 
 export default function Footer(){
     return (

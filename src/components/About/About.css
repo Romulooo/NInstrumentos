@@ -58,7 +58,7 @@
     margin-top: 428px;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 868px) {
     .about {
         height: auto;
         padding-bottom: 16px; 

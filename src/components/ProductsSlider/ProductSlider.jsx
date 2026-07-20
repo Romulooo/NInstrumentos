@@ -109,16 +109,16 @@ export default function ProductSlider() {
 
                 breakpoints={{
                   768: {
-                    slidesPerView: 2.5,
-                    spaceBetween: 40,
+                    slidesPerView: 3,
+                    spaceBetween: 20,
                   },
                   1024: {
                     slidesPerView: 5,
-                    spaceBetween: 132,
+                    spaceBetween: 32,
                   },
                   2148: {
                     slidesPerView: 7,
-                    spaceBetween: 132,
+                    spaceBetween: 64,
                   }
               }}
             >

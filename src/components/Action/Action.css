@@ -43,3 +43,8 @@
     background-color: #f401d4;
 }
 
+@media (max-width: 768px) {
+    .action p {
+        margin: 0 32px 32px 32px;
+    }
+}
