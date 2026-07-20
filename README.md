@@ -29,7 +29,7 @@ Antes de iniciar, é necessário que a máquina possua Node.js (versão 18 ou su
 #### 1. Clonar o Repositório
 Abra o terminal do VS Code ou do seu sistema e execute:
 ```bash
-git clone [https://github.com/Romulooo/NInstrumentos.git](https://github.com/Romulooo/NInstrumentos.git)
+git clone https://github.com/Romulooo/NInstrumentos.git
 ```
 
 #### 2. Instalar as Dependências
