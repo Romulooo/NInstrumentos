@@ -1,16 +1,33 @@
-# React + Vite
+# 🎸 NInstrumentos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NInstrumentos é uma Landing Page moderna e responsiva criada para a **Trilha Dev 26.1** da empresa júnior Pixel.
 
-Currently, two official plugins are available:
+![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite)
+![GSAP](https://img.shields.io/badge/GSAP-Animation-green?style=for-the-badge&logo=greensock)
+![CSS3](https://img.shields.io/badge/CSS3-Responsive-orange?style=for-the-badge&logo=css3)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Sobre o Projeto
+O projeto **NInstrumentos** foi desenvolvido para oferecer uma experiência visual rica. Conta com animações interativas engatilhadas pelo scroll da página, layout totalmente responsivo e componentes modulares em React.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🌟 Funcionalidades & Destaques
+- **Animações Interativas:** Animações com GSAP e ScrollTrigger ao rolar a página.
+- **Layout Responsivo:** Implementado com CSS Grid e Flexbox adaptável a todas as telas.
+- **Navegação Fluida:** Links de acesso rápido e seções organizadas.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Como Executar
+
+### ⚙️ Pré-requisitos
+Antes de iniciar, é necessário que a máquina possua Node.js (versão 18 ou superior) instalado.
+
+### 📃 Passo a Passo
+
+### 1. Clonar o Repositório
+Abra o terminal do VS Code ou do seu sistema e execute:
+```bash
+git clone [https://github.com/Romulooo/NInstrumentos.git](https://github.com/Romulooo/NInstrumentos.git)
+
