@@ -2,6 +2,8 @@
 
 NInstrumentos é uma Landing Page moderna e responsiva criada para a **Trilha Dev 26.1** da empresa júnior Pixel.
 
+**🔗 [Acesse o projeto online aqui!](https://romulooo.github.io/NInstrumentos/)**
+
 ![React](https://img.shields.io/badge/React-18-blue?style=for-the-badge&logo=react)
 ![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite)
 ![GSAP](https://img.shields.io/badge/GSAP-Animation-green?style=for-the-badge&logo=greensock)
